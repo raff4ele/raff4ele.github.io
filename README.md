@@ -1,4 +1,4 @@
-# Studio Borges — Palazzo immersivo 3D
+# humorai-survive-live
 
 Sito pubblico (nessun login):
 
